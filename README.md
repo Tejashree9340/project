@@ -3,7 +3,7 @@ Multi-layered malware detection system using static analysis, dynamic browser au
 
 ![Image](https://github.com/user-attachments/assets/fd11db6a-e040-49e6-bd3f-a1aa72c8b730)
 
-# 🛡️ Malware Scanner Backend
+# 🛡️ Malware Detection System
 
 This project implements a **comprehensive malware detection system** using multiple detection layers, dynamic analysis techniques, and external threat intelligence APIs.
 
