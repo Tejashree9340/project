@@ -107,6 +107,6 @@ For support, feedback, or project files, please contact **[vatshayan]**
 
 ### Website : http://finalproject.in/
 
-### Mail : [vatshayan007@gmail.com
+### Mail : vatshayan007@gmail.com
 
 
